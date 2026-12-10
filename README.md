@@ -1,5 +1,10 @@
 # pythaiidcard
 
+> [!IMPORTANT]
+> **This project is archived.** Its successor is [budprachachon](https://github.com/ninyawee/budprachachon), a Rust library with a touch app for Linux phones. It reads the same data (card fields, photo, laser ID, NHSO) and also copes with other programs resetting the card mid-read.
+>
+> pythaiidcard stays here as it was at v0.3.0 and gets no further fixes.
+
 Python library for reading Thai national ID cards using smartcard readers.
 
 ![pythaiidcard Cover](https://raw.githubusercontent.com/ninyawee/pythaiidcard/master/docs/assets/pythaiidcard-cover.png)
